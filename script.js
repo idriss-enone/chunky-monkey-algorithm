@@ -8,4 +8,11 @@ function chunkArrayInGroups(arr,n){
     return splitArray;
 }
 
+/*function chunkArrayInGroups(arr,n){
+    const result = [];
 
+    while(arr.length){
+        result.push(arr.splice(0,n)) 
+    }
+    return result;
+}*/
